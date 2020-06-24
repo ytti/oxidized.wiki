@@ -27,3 +27,39 @@ drwx------ 12 root root 4.0K Jan 31 14:53 ..
 -rw-r----- 1 root root 24K Jan 31 15:03 7750sw407.iad2
 -rw-r----- 1 root root 31K Jan 31 15:03 asw108.lax10
 ```
+
+# How to reduce the size of your git repo
+
+## Backup Repo
+`root@oxidize:/etc/oxidized/git-repos/Firewalls.git# git clone . /root/test/
+Cloning into '/root/test'...
+done.
+root@oxidize:/etc/oxidized/git-repos/Firewalls.git# cd /root/test`
+
+## Clean up Repo
+
+`1.1G    .
+root@oxidize:/etc/oxidized/git-repos/Switches.git# git gc --aggressive
+Counting objects: 136862, done.
+^@Delta compression using up to 8 threads.
+Compressing objects: 100% (136861/136861), done.
+Writing objects: 100% (136862/136862), done.
+Total 136862 (delta 85926), reused 0 (delta 0)
+Removing duplicate objects: 100% (256/256), done.
+Checking connectivity: 136868, done.
+root@oxidize:/etc/oxidized/git-repos/Switches.git# du -h
+19M ./objects/pack
+44K ./objects/6f
+8.0K    ./objects/info
+16K ./objects/74
+44K ./objects/8e
+52K ./objects/26
+48K ./objects/f3
+8.0K    ./objects/9b
+19M ./objects
+8.0K    ./refs/heads
+4.0K    ./refs/tags
+16K ./refs
+8.0K    ./hooks
+12K ./info
+19M .`
