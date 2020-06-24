@@ -31,14 +31,17 @@ drwx------ 12 root root 4.0K Jan 31 14:53 ..
 # How to reduce the size of your git repo
 
 ## Backup Repo
-`root@oxidize:/etc/oxidized/git-repos/Firewalls.git# git clone . /root/test/
+```
+root@oxidize:/etc/oxidized/git-repos/Firewalls.git# git clone . /root/test/
 Cloning into '/root/test'...
 done.
-root@oxidize:/etc/oxidized/git-repos/Firewalls.git# cd /root/test`
+root@oxidize:/etc/oxidized/git-repos/Firewalls.git# cd /root/test
+```
 
 ## Clean up Repo
 
-`1.1G    .
+```
+1.1G    .
 root@oxidize:/etc/oxidized/git-repos/Switches.git# git gc --aggressive
 Counting objects: 136862, done.
 ^@Delta compression using up to 8 threads.
@@ -62,4 +65,5 @@ root@oxidize:/etc/oxidized/git-repos/Switches.git# du -h
 16K ./refs
 8.0K    ./hooks
 12K ./info
-19M .`
+19M .
+```
