@@ -68,7 +68,7 @@ root@oxidize:/etc/oxidized/git-repos/Switches.git# du -h
 19M .
 ```
 
-## Sync Local Git to Remote Git
+# Sync Local Git to Remote Git
 
 Add your ssh-key to Gitlab
 
