@@ -67,3 +67,27 @@ root@oxidize:/etc/oxidized/git-repos/Switches.git# du -h
 12K ./info
 19M .
 ```
+
+## Sync Local Git to Remote Git
+
+Add your ssh-key to Gitlab
+
+config file change output
+```
+output:
+  default: git
+  git:
+    user: "your name"
+    email: youremail@yourdomain.com
+    repo: "/home/oxidized/.config/oxidized/oxidized.git"
+```
+
+```
+cd /home/oxidized/.config/oxidized/oxidized.git
+git config --global user.name "your name"
+git config --global user.email "youremail@yourdomain.com"
+git remote add origin git@gitlab.yourdomain.com:yourgitrepousername/oxidized.git
+git push -u origin master
+```
+
+
